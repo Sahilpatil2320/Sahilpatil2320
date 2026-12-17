@@ -11,7 +11,7 @@
 
 ### 👨‍💻 About Me
 
-- 👀 I’m interested in **web development**, **software development**, **android app development**, and **Java development**  
+- 👀 I’m interested in **Java development**, **software development**, **android app development**, and **web development**
 - 🌱 I’m currently learning **Java Full Stack Developement**  
 - 💞️ I’m looking to collaborate on exciting projects related to **android applications**, **Java-based apps**, and **scalable web applications**  
 - 📫 Reach me at: **sahilpatil222005@gmail.com**  
